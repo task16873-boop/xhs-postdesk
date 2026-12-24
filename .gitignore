@@ -1,0 +1,9 @@
+build/
+post.json
+.DS_Store
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+.env*
